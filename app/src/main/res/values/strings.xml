@@ -1,0 +1,21 @@
+<resources>
+    <string name="app_name">AutoAnswer</string>
+    <string name="start_capture">开始识别</string>
+    <string name="stop_capture">停止识别</string>
+    <string name="select_region">选择区域</string>
+    <string name="settings">设置</string>
+    <string name="api_key_hint">DeepSeek API Key</string>
+    <string name="base_url_hint">API Base URL</string>
+    <string name="model_hint">模型名称</string>
+    <string name="save">保存</string>
+    <string name="status_ready">准备就绪</string>
+    <string name="status_scanning">扫描中...</string>
+    <string name="status_paused">已暂停</string>
+    <string name="answer_label">答案：</string>
+    <string name="detail_label">解析：</string>
+    <string name="source_label">来源：</string>
+    <string name="channel_name">AutoAnswer 服务</string>
+    <string name="channel_description">屏幕捕获和识别服务</string>
+    <string name="notification_title">AutoAnswer 运行中</string>
+    <string name="notification_content">点击管理识别服务</string>
+</resources>
